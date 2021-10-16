@@ -25,6 +25,7 @@ There are some tools in this page [Wikidata Tools](https://www.wikidata.org/wiki
 * For example, DerDieDas page is given for performing some games on the German language.
 ### **For Programmers**
 * Some programming aims can be solved by these tools. 
+* [Wikirepo](https://github.com/andrewtavis/wikirepo) seems very useful.
 ### **Non Wikidata**
 * There are just four tools here.
 * For example, Telegram bot is for detecting usage of Wikidata items.
