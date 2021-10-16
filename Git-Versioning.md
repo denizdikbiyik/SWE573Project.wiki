@@ -90,7 +90,22 @@ In this page, Git as a Version Management System will be explained.
 * "git branch -a"
 * "git push origin" >>> will show an error says has no upstream branch ("git push --set-upstream origin bugfix")
 * "git push -u origin bugfix" >>> branch bugfix set up to track remote branch bugfix from origin
-* 
+* "less ~/.git"
+* "less .git/config"
+* "git log"
+* "gitx"
+* Two devs push to the same repo without pulling.
+* "git tag v1.0 b0823"
+* "git push origin --tags"
+* "git co v1.0"
+* "git reflog"
+* "git st"
+* "git co bugfix"
+* "emacs foo"
+* "git commit -a"
+* "less foo"
+* **Rebase**: creates new history
+
 
 # References: 
 1. [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
