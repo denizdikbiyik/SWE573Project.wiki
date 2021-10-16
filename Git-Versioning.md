@@ -2,7 +2,8 @@
 
 In this page, Git as a Version Management System will be explained. 
 1. First of all, below you can find some notes from Linux conference in 2013 whose title is [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4).
-2. Then,
+2. Then, there are some notes from [git --fast-version-control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) page. It explains about Version Control System (VCS).
+3. A simple direction about new repository notes can be found which is based on [Intro To Github For Version Control](https://ourcodingclub.github.io/tutorials/git/) page.
 
 ## **Git For Ages 4 and Up**
 * Git is written by Kernel developers for Linux Kernel Development. It is about Source Control Management (SCM). There are some phrases used for it.
@@ -107,6 +108,12 @@ In this page, Git as a Version Management System will be explained.
 * **Rebase**: creates new history
 * "git rebase -i HEAD^^" >>> ^ is number of commits
 
+## **git --fast-version-control**
+
+## **Intro To Github For Version Control**
+
 # References: 
 1. [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
-2. 
+2. [git --fast-version-control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+3. [Intro To Github For Version Control](https://ourcodingclub.github.io/tutorials/git/)
+4. One more beneficial source which is not used in this page: [Git — Version Control System](https://towardsdatascience.com/git-version-control-system-666a1ffd85d3)
