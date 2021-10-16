@@ -29,3 +29,8 @@ There are some tools in this page [Wikidata Tools](https://www.wikidata.org/wiki
 ### **Non Wikidata**
 * There are just four tools here.
 * For example, Telegram bot is for detecting usage of Wikidata items.
+## **Project Analysis**
+* One example Wikiproject analysis is done here. The project is [Hospitals](https://www.wikidata.org/wiki/Wikidata:WikiProject_Hospitals).
+* Especially Queries part of it is found beneficial and it is tried in the querying part mentioned above.
+* This type of projects makes people inspired to develop some more useful ones.
+* Because it is for ontology related project, it is an essential one.
