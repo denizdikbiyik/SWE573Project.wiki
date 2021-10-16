@@ -105,7 +105,7 @@ In this page, Git as a Version Management System will be explained.
 * "git commit -a"
 * "less foo"
 * **Rebase**: creates new history
-
+* "git rebase -i HEAD^^" >>> ^ is number of commits
 
 # References: 
 1. [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
