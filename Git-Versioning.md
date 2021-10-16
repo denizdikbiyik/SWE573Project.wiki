@@ -109,6 +109,7 @@ In this page, Git as a Version Management System will be explained.
 * "git rebase -i HEAD^^" >>> ^ is number of commits
 
 ## **git --fast-version-control**
+* Version control is used for recording changes and getting them back later. In real life, people control the files and sometimes dublicate them with moving to another folder just to get a versioning process. For software development cycle, VCS is created to check the versions easily. Centralized Version Control Systems allows to work together with many people and have several versions on the system. Because this type also has some problems which makes collaborators not be able to add new version, Distributes Version Control Systems (DVCS) are created. Git is an example of these DVCS. It allows to see all the history. Cloning option also gives all history's copy. 
 
 ## **Intro To Github For Version Control**
 
