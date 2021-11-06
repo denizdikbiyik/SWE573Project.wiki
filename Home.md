@@ -10,3 +10,6 @@ Some of them are research results, some of them are the business related work fo
 5. [Elicitation Methods and Questions](https://github.com/denizdikbiyik/SWE573Project/wiki/5.-Elicitation-Methods-and-Questions)
 6. [Refined Requirements](https://github.com/denizdikbiyik/SWE573Project/wiki/6.-Refined-Requirements)
 7. [MockUps](https://github.com/denizdikbiyik/SWE573Project/wiki/7.-MockUps)
+8. [Use Case Diagram]()
+9. [Sequence Diagram]()
+10. [Class Diagram]()
