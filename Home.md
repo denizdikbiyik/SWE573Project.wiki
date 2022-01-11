@@ -1,5 +1,7 @@
 Welcome to the SWE573Project wiki!
 
+The CommUnity project deployment link is: http://18.118.206.83/
+
 Under this wiki, the pages related to project can be found. 
 
 Some of them are research results, some of them are the business related work for the project.
